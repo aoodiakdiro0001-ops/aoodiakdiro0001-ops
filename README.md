@@ -66,3 +66,29 @@
 **© 2026 Baran Avisat — All Rights Reserved.**
 📧 baranavisat@gmail.com · 📱 +90 531 326 37 22 · 🏦 IBAN `TR10 0001 0090 1008 4013 0050 01`
 </div>
+
+---
+
+## 🧰 Local-first CLI tools · أدوات محلية بلا اشتراكات
+
+| Tool | Price | Link |
+|---|---|---|
+| BaranExcalibur AI-Shield | $249 | https://baranavi.gumroad.com/l/excalibur-ai-shield |
+| Next.js SaaS Starter Kit | $49 | https://baranavi.gumroad.com/l/next-saas |
+| BankRecBaran | $39 | https://baranavi.gumroad.com/l/nsksy |
+| PDFRedactBaran | $35 | https://baranavi.gumroad.com/l/onhngh |
+| n8nGitOpsBaran | $29 | https://baranavi.gumroad.com/l/aizfcd |
+| VibeAuditBaran | $29 | https://baranavi.gumroad.com/l/zvktru |
+| SafeExecBaran | $19 | https://baranavi.gumroad.com/l/ysyyne |
+
+Use **LAUNCH25** for 25% off · one-time purchase, perpetual license.
+Quick store page: https://aoodiakdiro0001-ops.github.io/baran-cli-tools/
+
+## Open-source proof
+
+- [paraloom-wallet #346](https://github.com/paraloom-labs/paraloom-wallet/pull/346) - swap output accounting.
+- [paraloom-wallet #347](https://github.com/paraloom-labs/paraloom-wallet/pull/347) - one re-shield recovery at a time.
+- [paraloom-wallet #348](https://github.com/paraloom-labs/paraloom-wallet/pull/348) - one re-shield resolution shared by the UI and the background.
+
+Open pull requests - not merged until the repository says so.
+Async contact only: baranavisat@gmail.com · GitHub issues.
