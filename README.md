@@ -84,6 +84,8 @@
 Use **LAUNCH25** for 25% off · one-time purchase, perpetual license.
 Quick store page: https://aoodiakdiro0001-ops.github.io/baran-cli-tools/
 
+**Catalog: 17 local CLI tools** — the 7 core tools above plus 10 new releases with documented test suites. Browse the full catalog: https://aoodiakdiro0001-ops.github.io/baran-cli-tools/
+
 ## Open-source proof
 
 - [paraloom-wallet #346](https://github.com/paraloom-labs/paraloom-wallet/pull/346) - swap output accounting.
