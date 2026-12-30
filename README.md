@@ -4,9 +4,13 @@
 ### واجهة التحصيل المالي الرسمية · منتجات برمجية جاهزة بموارد مجانية 100%
 
 [![Store](https://img.shields.io/badge/🛒-Gumroad%20Store-ff90e8?style=for-the-badge)](https://baranavi.gumroad.com/)
-[![Products](https://img.shields.io/badge/📦-67%20product%20live-brightgreen?style=for-the-badge)](https://baranavi.gumroad.com/)
+[![Products](https://img.shields.io/badge/📦-62%20product%20live-brightgreen?style=for-the-badge)](https://baranavi.gumroad.com/)
 [![License](https://img.shields.io/badge/License-MIT%20·%20©%202026-blue?style=for-the-badge)](LICENSE)
 [![WhatsApp](https://img.shields.io/badge/📱-WhatsApp%20%2B90%20531%20326%2037%2022-25D366?style=for-the-badge)](https://wa.me/905313263722)
+
+> **I ship working security & productivity tools as full source code (62 products live, one-time price).** Browse the [Gumroad store](https://baranavi.gumroad.com/) and use code **`LAUNCH25`** for 25% off.
+> **Request an async written security audit:** Email **baranavisat@gmail.com** for a written asynchronous security audit.
+
 
 ---
 
@@ -31,7 +35,7 @@
 | [**Match-ZeroBaran**](https://baranavi.gumroad.com/l/match-zerobaran) | محرك توصيات ذكي وبيع متقاطع | **$39** لمرة واحدة |
 | [**Secret-ZeroBaran**](https://baranavi.gumroad.com/l/secret-zerobaran) | خزنة أسرار بـ Zero-Knowledge | **$19** لمرة واحدة |
 | [**Code-Shield**](https://baranavi.gumroad.com/l/code-shield) | حماية مساحات العمل والكود | **$19** لمرة واحدة |
-| [**كل المنتجات**](https://baranavi.gumroad.com/) | 67 منتجاً · أداة أمنية · إنتاجية · تحليل · ذكاء اصطناعي | من **$5** |
+| [**كل المنتجات**](https://baranavi.gumroad.com/) | 62 منتجاً · أداة أمنية · إنتاجية · تحليل · ذكاء اصطناعي | من **$5** |
 
 ### 🔥 لماذا أسعارنا أقل من السوق؟
 | المنافس (اشتراك شهري) | السعر | منتجنا (لمرة واحدة) |
@@ -88,6 +92,11 @@ Quick store page: https://aoodiakdiro0001-ops.github.io/baran-cli-tools/
 
 ## Open-source proof
 
+**Merged pull requests:**
+- [ConnectChats/ConnectChats #11](https://github.com/ConnectChats/ConnectChats/pull/11) - merged.
+- [adam0307a/freemux #11](https://github.com/adam0307a/freemux/pull/11) - merged.
+
+**Open pull requests:**
 - [paraloom-wallet #346](https://github.com/paraloom-labs/paraloom-wallet/pull/346) - swap output accounting.
 - [paraloom-wallet #347](https://github.com/paraloom-labs/paraloom-wallet/pull/347) - one re-shield recovery at a time.
 - [paraloom-wallet #348](https://github.com/paraloom-labs/paraloom-wallet/pull/348) - one re-shield resolution shared by the UI and the background.
